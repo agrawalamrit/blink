@@ -286,7 +286,9 @@ function Home()
                 </section>
             </main>
 
-            <footer>blink. © 2026</footer>
+            <footer>
+                blink. © 2026 | Designed & developed by Amrit Agrawal
+            </footer>
         </div>
     );
 }
