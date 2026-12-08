@@ -23,7 +23,10 @@ import java.nio.file.Path;
 
 @RestController
 @RequestMapping("/api/transfers")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://blink-frontend-five.vercel.app"
+})
 public class TransferController
 {
     private final TransferService transferService;
