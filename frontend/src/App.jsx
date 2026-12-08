@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Routes, Route, useNavigate, useParams } from "react-router-dom";
 import "./App.css";
 
-const API_BASE = "http://localhost:8080";
+const API_BASE = "https://blink-backend-ochre.vercel.app";
 
 function Home()
 {
