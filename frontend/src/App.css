@@ -412,3 +412,33 @@ footer
     text-transform: uppercase;
     box-sizing: border-box;
 }
+.transfer-code
+{
+    text-align: center;
+    padding: 24px;
+    margin-bottom: 16px;
+    background: #f4f2ff;
+    border-radius: 14px;
+}
+
+.transfer-code p
+{
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.transfer-code h1
+{
+    font-size: 56px;
+    letter-spacing: 12px;
+    color: #6557ff;
+    margin: 8px 0;
+    font-weight: 800;
+}
+
+.transfer-code span
+{
+    color: #888;
+    font-size: 13px;
+}

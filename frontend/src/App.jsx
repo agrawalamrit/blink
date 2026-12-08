@@ -218,6 +218,11 @@ function Home()
 
                     {transferLink && (
                         <div className="result">
+                            <div className="transfer-code">
+                                <p>Your transfer code is</p>
+                                <h1>{transferLink.split("/").pop()}</h1>
+                                <span>Share this code with the receiving device</span>
+                            </div>
                             <p>Your transfer link is ready!</p>
 
                             <div className="link-box">
