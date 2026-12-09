@@ -293,6 +293,7 @@ function Home()
     );
 }
 
+
 function Receive()
 {
     const { token } = useParams();
@@ -303,6 +304,7 @@ function Receive()
     const [loading, setLoading] = useState(false);
     const [retrieved, setRetrieved] = useState(false);
     const [error, setError] = useState("");
+    const [copied, setCopied] = useState(false);
 
     async function retrieveContent()
     {
@@ -311,6 +313,7 @@ function Receive()
         setContent("");
         setContentType("");
         setRetrieved(false);
+        setCopied(false);
 
         try
         {
@@ -343,6 +346,24 @@ function Receive()
         finally
         {
             setLoading(false);
+        }
+    }
+
+    async function copyContent()
+    {
+        try
+        {
+            await navigator.clipboard.writeText(content);
+            setCopied(true);
+
+            setTimeout(() =>
+            {
+                setCopied(false);
+            }, 2000);
+        }
+        catch(err)
+        {
+            setError("Could not copy content.");
         }
     }
 
@@ -407,6 +428,14 @@ function Receive()
                                     {content}
                                 </span>
                             </div>
+
+                            <button
+                                className="submit-btn"
+                                onClick={copyContent}
+                                style={{ marginTop: "12px" }}
+                            >
+                                {copied ? "Copied!" : "Copy text"}
+                            </button>
                         </div>
                     )}
 
@@ -437,10 +466,13 @@ function Receive()
                 </section>
             </main>
 
-            <footer>blink. © 2026</footer>
+            <footer>
+                blink. © 2026 | Designed & developed by Amrit Agrawal
+            </footer>
         </div>
     );
 }
+
 
 function App()
 {
