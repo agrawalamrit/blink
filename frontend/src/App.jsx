@@ -135,7 +135,7 @@ function Home()
         <div className="app">
             <nav className="navbar">
                 <div className="logo">blink<span>.</span></div>
-                <div className="nav-tagline">Transfer. Retrieve. Gone.</div>
+                <div className="nav-tagline">Designed & developed by Amrit Agrawal</div>
             </nav>
 
             <main className="container">
@@ -287,7 +287,7 @@ function Home()
             </main>
 
             <footer>
-                blink. © 2026 | Designed & developed by Amrit Agrawal
+                blink. © 2026
             </footer>
         </div>
     );
@@ -379,7 +379,7 @@ function Receive()
                 </div>
 
                 <div className="nav-tagline">
-                    Transfer. Retrieve. Gone.
+                    Designed & developed by Amrit Agrawal
                 </div>
             </nav>
 
